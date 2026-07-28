@@ -30,5 +30,9 @@ chmod +x Server-Performance-Script.sh
 - learned how top free df who uptime commands and i can use them
 - i also learned how to manupilate texts with awk grep cut head commands
 
+## roadmap.sh link of this project
+https://roadmap.sh/projects/server-stats
+
 ## License
 Mili Islam Ramzi
+
