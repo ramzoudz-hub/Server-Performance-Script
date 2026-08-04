@@ -1,38 +1,149 @@
-# Server-Performance-Script
-A Bash script that displays basic Linux server performance information.
+# Server Performance Script
+
+A simple Bash script that displays basic Linux server performance information.
 
 This project was built to practice Linux command-line tools and Bash scripting by collecting and displaying system statistics.
 
+---
+
 ## Features
 
-- CPU usage
-- Memory usage
-- Disk usage
-- Top CPU-consuming processes
-- Top memory-consuming processes
-- System uptime
-- Logged-in users
+* Display CPU usage
+* Display memory usage
+* Display disk usage
+* Show the top CPU-consuming processes
+* Show the top memory-consuming processes
+* Display system uptime
+* Display logged-in users
 
-## to use the script you need to clone this repository with : 
+---
+
+## Technologies & Commands Used
+
+* Bash
+* `top`
+* `ps`
+* `free`
+* `df`
+* `uptime`
+* `who`
+* `awk`
+* `grep`
+* `cut`
+* `head`
+
+---
+
+## Project Structure
+
+```text
+Server-Performance-Script/
+├── Server-Performance-Script.sh
+└── README.md
+```
+
+---
+
+## Requirements
+
+* Linux
+* Bash
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
 git clone https://github.com/ramzoudz-hub/Server-Performance-Script.git
+```
 
-## then u need to be inside the directory by using : 
-cd Server-Performance-Script/
+Move into the project directory:
 
-## after that we need to let the file be executable :
+```bash
+cd Server-Performance-Script
+```
+
+Make the script executable:
+
+```bash
 chmod +x Server-Performance-Script.sh
+```
 
-## then we need just run it : 
+Run the script:
+
+```bash
 ./Server-Performance-Script.sh
+```
 
-## what i learned from this small projects : 
-- how to write a bash script (variables,functions,how to put a command in a variable)
-- learned how top free df who uptime commands and i can use them
-- i also learned how to manupilate texts with awk grep cut head commands
+---
 
-## roadmap.sh link of this project
+## Example Output
+
+```text
+========================
+CPU Usage
+========================
+4.8%
+
+========================
+Memory Usage
+========================
+Total: 15Gi
+Used : 4Gi
+Free : 8Gi
+
+========================
+Disk Usage
+========================
+/dev/sda1 65%
+
+========================
+Top CPU Processes
+========================
+...
+```
+
+---
+
+## What I Learned
+
+While building this project, I practiced:
+
+* Writing Bash scripts.
+* Creating and using functions.
+* Working with variables.
+* Processing command output using pipes.
+* Manipulating text with `awk`, `grep`, `cut`, and `head`.
+* Using Linux system monitoring commands such as `top`, `ps`, `free`, `df`, `uptime`, and `who`.
+* Organizing a Bash script into reusable functions.
+
+---
+
+## Future Improvements
+
+Some ideas for future versions:
+
+* Add colored terminal output.
+* Improve CPU usage calculation.
+* Export results to a log file.
+* Add network usage statistics.
+* Display CPU and memory usage as percentages.
+* Add command-line options.
+
+---
+
+## Project Source
+
+This project is based on the Server Performance Stats challenge from roadmap.sh:
+
 https://roadmap.sh/projects/server-stats
 
-## License
-Mili Islam Ramzi
+---
 
+## License
+
+MIT License
+
+Created by **Mili Islam Ramzi**.
